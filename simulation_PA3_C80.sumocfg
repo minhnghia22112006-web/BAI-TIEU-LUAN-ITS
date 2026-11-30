@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="network_PA3_C80.net.xml"/>
+        <route-files value="routes_Chuong2.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+    <processing>
+        <time-to-teleport value="-1"/>
+    </processing>
+    <output>
+        <tripinfo-output value="tripinfo_PA3_C80.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+</configuration>
