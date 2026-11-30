@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="network_HienTrang_C65.net.xml"/>
+        <route-files value="routes_Chuong2.rou.xml,routes_NhieuLoan.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+    <processing>
+        <time-to-teleport value="-1"/>
+    </processing>
+    <output>
+        <tripinfo-output value="tripinfo_HienTrang_NhieuLoan.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+</configuration>
