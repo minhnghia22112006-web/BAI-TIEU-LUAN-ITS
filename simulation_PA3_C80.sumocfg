@@ -2,7 +2,7 @@
 <configuration>
     <input>
         <net-file value="network_PA3_C80.net.xml"/>
-        <route-files value="routes_Chuong2.rou.xml"/>
+        <route-files value="routes_Chuong2_ped.rou.xml,persons.rou.xml"/>
     </input>
     <time>
         <begin value="0"/>
@@ -13,7 +13,7 @@
         <time-to-teleport value="-1"/>
     </processing>
     <output>
-        <tripinfo-output value="tripinfo_PA3_C80.xml"/>
+        <tripinfo-output value="tripinfo_NguoiDiBo_PA3_C80.xml"/>
         <tripinfo-output.write-unfinished value="true"/>
     </output>
 </configuration>
